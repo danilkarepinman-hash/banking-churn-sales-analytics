@@ -1,0 +1,6 @@
+product_id,product_name,product_type,revenue_proxy
+1,Credit Card,Card,1500
+2,Deposit,Savings,3000
+3,Mutual Fund,Investment,5000
+4,Loan,Lending,8000
+5,Insurance,Insurance,2500

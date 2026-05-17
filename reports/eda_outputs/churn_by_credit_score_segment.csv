@@ -1,0 +1,6 @@
+credit_score_segment,total_customers,churned_customers,churn_rate
+Poor,2362,520,22.02
+Very Good,1224,252,20.59
+Fair,3331,685,20.56
+Excellent,655,128,19.54
+Good,2428,452,18.62

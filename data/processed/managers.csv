@@ -1,0 +1,21 @@
+manager_id,branch,city,experience_months
+1,Branch A,Moscow,41
+2,Branch B,Saint Petersburg,54
+3,Branch C,Kazan,31
+4,Branch D,Nizhny Novgorod,17
+5,Branch E,Samara,45
+6,Branch A,Moscow,10
+7,Branch B,Saint Petersburg,23
+8,Branch C,Kazan,41
+9,Branch D,Nizhny Novgorod,21
+10,Branch E,Samara,25
+11,Branch A,Moscow,13
+12,Branch B,Saint Petersburg,13
+13,Branch C,Kazan,26
+14,Branch D,Nizhny Novgorod,55
+15,Branch E,Samara,38
+16,Branch A,Moscow,42
+17,Branch B,Saint Petersburg,26
+18,Branch C,Kazan,5
+19,Branch D,Nizhny Novgorod,24
+20,Branch E,Samara,55

@@ -1,0 +1,21 @@
+manager_id,branch,city,sales_count,total_sales_amount,avg_ticket
+20,Branch E,Samara,113,17609122,155832.94
+7,Branch B,Saint Petersburg,101,15302579,151510.68
+10,Branch E,Samara,93,15125194,162636.49
+16,Branch A,Moscow,96,14930320,155524.17
+17,Branch B,Saint Petersburg,93,14707393,158144.01
+3,Branch C,Kazan,91,14699015,161527.64
+4,Branch D,Nizhny Novgorod,84,14623768,174092.48
+12,Branch B,Saint Petersburg,89,13785792,154896.54
+13,Branch C,Kazan,94,13777099,146564.88
+5,Branch E,Samara,88,13685482,155516.84
+1,Branch A,Moscow,82,12981406,158309.83
+18,Branch C,Kazan,86,12913965,150162.38
+8,Branch C,Kazan,94,12587690,133911.6
+11,Branch A,Moscow,81,12497222,154286.69
+6,Branch A,Moscow,87,12296721,141341.62
+14,Branch D,Nizhny Novgorod,90,12170090,135223.22
+19,Branch D,Nizhny Novgorod,83,11928813,143720.64
+2,Branch B,Saint Petersburg,85,11342915,133446.06
+15,Branch E,Samara,76,11333714,149127.82
+9,Branch D,Nizhny Novgorod,79,11055152,139938.63

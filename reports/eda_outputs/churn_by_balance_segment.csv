@@ -1,0 +1,6 @@
+balance_segment,total_customers,churned_customers,churn_rate
+Premium Balance,34,19,55.88
+Low Balance,75,26,34.67
+High Balance,4765,1192,25.02
+Medium Balance,1509,300,19.88
+Zero Balance,3617,500,13.82
